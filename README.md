@@ -1,5 +1,5 @@
 # Campus-convenience-store 校园小卖铺管理系统
-> 基于 SpringBoot + Vue.js 实现的校园小卖铺双角色管理系统，包含管理员后台与消费者前端，支持完整商品交易、订单履约、数据统计业务闭环。
+> 基于 `SpringBoot` + `Vue.js` 实现的校园小卖铺双角色管理系统，包含管理员后台与消费者前端，支持完整商品交易、订单履约、数据统计业务闭环。
 ## 项目简介
 本项目针对校园小卖铺业务场景设计并实现了管理员 / 消费者双角色权限系统，完成从用户注册登录、商品管理、购物车、订单结算到发货收货的全流程业务闭环。系统具备清晰的前后端分离架构、稳定的数据交互能力与完善的业务模块，可直接应用于小型零售、便利店、校园商铺等场景。
 ## 页面展示
@@ -14,17 +14,17 @@
 
 ## 技术栈
 ### 后端
-Java (JDK 21)
-Spring Boot
-Maven 项目构建与依赖管理
-MySQL（UTF-8 编码）
-RESTful API 接口设计
+`Java (JDK 21)`
+`Spring Boot`
+`Maven` 项目构建与依赖管理
+`MySQL`（UTF-8 编码）
+`RESTful API` 接口设计
 ### 前端
-Vue.js
-npm 依赖管理
+`Vue.js`
+`npm` 依赖管理
 ### 数据库
-MySQL 8.0+
-字符集：UTF-8
+`MySQL 8.0+`
+字符集：`UTF-8`
 包含用户、商品、购物车、订单、订单履约等核心数据表
 ## 核心功能
 ### 消费者端
@@ -51,16 +51,23 @@ Campus-convenience-store/
 ```
 ## 快速启动
 ### 1. 导入数据库
-执行 code2026.sql 初始化数据库与数据表。
+执行
+```plaintext
+code2026.sql
+```
+初始化数据库与数据表。
 ### 2. 启动后端
-进入 code2026 目录，使用 Maven 构建：
-plaintext
+进入 `code2026` 目录，使用 `Maven` 构建：
+```plaintext
 mvn spring-boot:run
+```
 ### 3. 启动前端
 进入前端目录，安装依赖并运行：
-plaintext
+```plaintext
 npm install
 npm run dev
+```
 ### 4. 访问系统
 消费者前端：http://localhost:8260
+
 管理员后台：http://localhost:5503/admin
